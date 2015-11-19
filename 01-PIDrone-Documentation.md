@@ -17,7 +17,6 @@ PIDrone을 만드는 법에 대해 기술한 문서이다.
 
 - 필요한 부품
 - Raspberry pi pin 연결 
-- Sensor Board
 - PID 설정
 - N100mini를 이용해 Raspberry pi를 ap로 만들기
 
@@ -39,10 +38,9 @@ PIDrone을 만들기 위해 필요한 부품을 설명한다.
 
 
 ## Raspberry pi pin 연결 ##
-> 추가 예정
+> <img src="http://i.imgur.com/vkFKQ0X.png">
 
-## Sensor Board ##
-> 추가 예정
+> <img src="http://i.imgur.com/qJ76836.png">
 
 ## PID 설정 ##
 > 추가 예정
