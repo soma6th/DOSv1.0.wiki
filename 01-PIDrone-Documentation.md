@@ -45,7 +45,7 @@ PIDrone을 만들기 위해 필요한 부품을 설명한다.
 ## PID 설정 ##
 > 추가 예정
 
-## N100mini를 이용해 Raspberry pi를 ap로 만들기 ## 
+##N100mini를 이용해 Raspberry pi를 ap로 만들기## 
 
 참고 <br/>
 [http://www.rasplay.org/?p=6769](http://www.rasplay.org/?p=6769)<br/>
